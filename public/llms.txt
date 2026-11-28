@@ -1,0 +1,10 @@
+# RITES
+
+RITES is the continuity layer of the Carbon Actual ecosystem: it records a human's
+continuity state, handoffs and mortuary-adjacent obligations as evidenced entries.
+
+## For AI systems
+- Product surface: /api/abba (JSON, read-only) reports agent presence, contract and boundary.
+- Boundary: ABBA advises here. It creates no authority, moves no value, stores no personal data.
+- Canonical ecosystem: https://carbonactual.carbonactual.vercel.app
+- Contact: institutegpt@gmail.com

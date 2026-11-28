@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rites-platform.vercel.app/sitemap.xml

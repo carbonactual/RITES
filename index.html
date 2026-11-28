@@ -20,6 +20,7 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "RITES", "url": "https://rites-platform.vercel.app/", "description": "RITES — continuity layer keeping memory, provenance and handover trails across the ecosystem."}</script>
 </head>
   <body>
+  <h1 style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0">RITES: the registry of human continuity</h1>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   <script id="rites-pwa-register">(()=>{if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(e=>console.warn('RITES PWA:',e)));let d=null;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();d=e;let b=document.createElement('button');b.textContent='Install RITES';b.id='rites-install';b.style.cssText='position:fixed;right:16px;bottom:16px;z-index:99999;padding:11px 15px;border:1px solid #ffffff22;border-radius:999px;background:#07090d;color:#fff;font:700 12px system-ui;box-shadow:0 12px 32px #0007';document.body.appendChild(b);b.onclick=async()=>{if(!d)return;d.prompt();try{await d.userChoice}catch(_){}d=null;b.remove()}});window.addEventListener('appinstalled',()=>{document.getElementById('rites-install')?.remove();d=null})})();</script></body>
